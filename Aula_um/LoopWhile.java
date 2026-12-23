@@ -19,6 +19,5 @@ public class LoopWhile {
         System.out.println("Média de avaliações " + (mediaAvaliacao / totalNotas));
         
     }    
-}
-    }
+ }
 }
