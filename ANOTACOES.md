@@ -132,3 +132,27 @@ int y = (int) x;
 
 ![alt text](image.png)
 
+#### Classe Scanner
+
+É utilizada para ler dados de entrada em um programa Java, dados que podem ser lidos a partir de arquivos, fluxos de entrada, Strings e até mesmo a entrada do usuário através do teclado.
+
+Para usá-la é necessário importá-la no início do programa com: **import java.util.Scanner;**
+
+public class ExemploScanner {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.print("Digite seu nome: ");
+        String nome = scanner.nextLine();
+        System.out.print("Digite sua idade: ");
+        int idade = scanner.nextInt();
+        System.out.print("Digite o valor que pretende investir esse mês: ");
+        double valor = scanner.nextDouble();
+
+        System.out.println(nome + " que tem " + idade + " anos, irá investir R$ " + valor + " esse mês.");
+
+        scanner.close();
+    }
+}
+
+
