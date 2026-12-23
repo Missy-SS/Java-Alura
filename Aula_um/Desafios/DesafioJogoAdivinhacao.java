@@ -20,6 +20,10 @@ public class DesafioJogoAdivinhacao {
 
             if (tentativa == numeroAleatorio) 
                 System.out.println("Você acertou, o valor é: " + numeroAleatorio);
+            else if (tentativa < numeroAleatorio)
+                System.out.println("Tentativa menor que o número");
+            else 
+                System.out.println("Tentativa maior que o número");
             
         }
 
