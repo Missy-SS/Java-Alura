@@ -155,4 +155,60 @@ public class ExemploScanner {
     }
 }
 
+#### Classes e Objetos
 
+**Classe**: É uma estrutura que define um tipo de objeto. A classe é como um molde, que define quais são as características (atributos) e comportamentos (métodos) que os objetos desse tipo vão possuir. Padroniza os objetos.
+
+**Exemplo**
+public class Pessoa {
+    String nome;
+    int idade;
+
+    void fazAniversario() {
+        idade++;
+    }
+}
+
+**Objeto**: É uma instância de uma classe, representa informações na aplicação, para criar um objeto em Java, usamos a palavra reservada ***new*** seguida do nome da classe e de parênteses vazio.
+
+**Exemplo**
+Pessoa pessoa1 = new Pessoa();
+
+Criamos um objeto a partir da classe **Pessoa**, guardamos na variável **pessoa1** uma referência a ele. Esse objeto vai possuir atributos como nome e idade, além do método fazAniversario(). Podemos representar uma pessoa.
+
+**Exemplo**
+Pessoa pessoa1 = new Pessoa();
+
+pessoa1.nome = "Ana";
+pessoa1.idade = 20;
+
+System.out.println(pessoa1.nome + " tem " + pessoa1.idade + " anos");
+
+pessoa1.fazAniversario();
+
+System.out.println("A idade agora é: " + pessoa1.idade);
+
+É possível criar vários objetos do tipo **Pessoa**, todo terão os mesmos atributos e métodos, pois são da mesma classe, mas todos com informações distintas.
+
+**Exemplo**
+Pessoa pessoa1 = new Pessoa();
+
+pessoa1.nome = "Ana";
+pessoa1.idade = 20;
+
+System.out.println(pessoa1.nome + " tem " + pessoa1.idade + " anos");
+
+pessoa1.fazAniversario();
+
+System.out.println("A idade agora é: " + pessoa1.idade);
+
+Pessoa pessoa2 = new Pessoa();
+
+pessoa2.nome = "Carlos";
+pessoa2.idade = 20;
+
+System.out.println(pessoa2.nome + " tem " + pessoa2.idade + " anos");
+
+pessoa2.fazAniversario();
+
+System.out.println("A idade agora é: " + pessoa2.idade);
