@@ -53,7 +53,7 @@ public class ContaBancaria {
                 case 0:
                     System.out.println("\n**************************************\n\n");
                     System.out.println("Operações\n\n");
-                    System.out.println("1.  Consultar saldos\n2.    Receber valor\n3.   Transferir valor\n4.    Sair\n\n");
+                    System.out.println("1.  Consultar saldos\n2.  Receber valor\n3.  Transferir valor\n4.  Sair\n\n");
                     System.out.println("Digite a opção desejada:    ");
                     selecaoOperacao = leitura.nextInt();
                     operacaoSelecionada = "Nenhuma";
