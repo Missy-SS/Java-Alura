@@ -17,4 +17,9 @@ public class Filme {
             somaDasAvaliacoes += nota;
             totalDeAvaliacoes++;
         }
+
+        double pegaMedia(){
+            double media = somaDasAvaliacoes / totalDeAvaliacoes;
+            return media;
+        }
 }

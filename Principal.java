@@ -12,5 +12,6 @@ public class Principal {
         meuFilme.avalia(10);
         System.out.println(meuFilme.somaDasAvaliacoes);
         System.out.println(meuFilme.totalDeAvaliacoes);
+        System.out.println(meuFilme.pegaMedia());
     }
 }
