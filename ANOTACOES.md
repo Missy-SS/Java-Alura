@@ -212,3 +212,83 @@ System.out.println(pessoa2.nome + " tem " + pessoa2.idade + " anos");
 pessoa2.fazAniversario();
 
 System.out.println("A idade agora é: " + pessoa2.idade);
+
+#### Modificadores de Acesso
+
+##### Public
+
+É o mais permissivo de todos. Uma classe, atributo ou método declarado como public pode ser acessado por qualquer classe em qualquer pacote. Pode ser utilizado livremente.
+
+
+**Exemplo**
+public class Conta {
+
+    public double saldo;
+
+    public void sacar(double valor){
+
+    }
+}
+
+public class Principal {
+
+    public static void main(String[] args) {
+        Conta c1 = new Conta();
+        c1.saldo = 300;
+        c1.sacar(100);
+    }
+}
+
+##### Default(Package-private)
+
+É aquele que não especifica nenhum modificador de acesso. Quando nenhum modificador de acesso é especificado, a classe, atributo ou método pode ser acessado apenas pelas classes que estão no mesmo pacote.
+
+**Exemplo**
+package br.com.alura.conta;
+
+public class Conta {
+
+    double saldo;
+
+    void sacar(double valor) {
+
+    }
+}
+
+package br.com.alura.testes;
+
+public class Principal {
+
+    public static void main(String[] args) {
+        Conta c1 = new Conta();
+        c1.saldo = 300;
+        c1.sacar(100);
+    }
+}
+
+A classe Conta está em um pacote e a classe Principal em outro. A classe Conta pode ser instanciada dentro da classe Principal, pois ela possui o modificador de acesso public, mas o atributo saldo e o método sacar tem o modificador default e, não podem ser acessados de dentro da classe Principal.
+
+##### Private
+
+É o mais restritivo. Uma classe, atributo ou método declarado como private só pode ser acessado dentro da própria classe.
+
+**Exemplo**
+public class Conta {
+    private double saldo;
+
+    private void sacar(double valor){
+
+    }
+}
+
+
+public class Principal {
+
+    public static void main(String[] args){
+        Conta c1 = new Conta();
+        c1.saldo = 300;
+        c1.sacar(100);
+    }
+}
+
+O atributo saldo e o método sacar foram declarados como private, e não podem ser acessados de fora da própria classe Conta.
